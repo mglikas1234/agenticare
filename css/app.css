@@ -1,13 +1,13 @@
 /* AgentICare — κοινό στιλ όλων των εφαρμογών
    Μπλε #16224A · Ουρανός #7FB8D9 · Κοράλλι #E8604C · Ρόδι #C2453A */
-:root{color-scheme:light dark;
+:root{color-scheme:light;
  --blue:#16224a;--sky:#7fb8d9;--coral:#e8604c;--pom:#c2453a;
  --bg:light-dark(#f4f6fa,#0c1226);--paper:light-dark(#ffffff,#151d36);--ink:light-dark(#16224a,#e9edf7);
  --mute:light-dark(#56607c,#9ca6c2);--line:light-dark(#e2e6ef,#27304f);
  --oks:light-dark(#e4f2ea,#15301f);--ok:light-dark(#2d7a56,#63c393);
  --warns:light-dark(#fff2da,#382a10);--warn:light-dark(#9a6200,#f0b545);
  --cs:light-dark(#fde8e4,#3a1d1a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Commissioner,system-ui,sans-serif;overflow-x:clip}
 button,input,select,textarea{font:inherit;color:inherit}
