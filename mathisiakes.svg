@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-label="Εικονογράφηση: κύβοι γραμμάτων, κάρτες συλλαβών, αριθμοί, βιβλίο και μολύβι">
+<rect width="400" height="400" rx="28" fill="#fdf2e9"/>
+<circle cx="320" cy="78" r="70" fill="#e8b8dc" opacity=".55"/>
+<circle cx="70" cy="330" r="90" fill="#8bbab0" opacity=".45"/>
+<text x="200" y="58" text-anchor="middle" font-family="Georgia,serif" font-size="26" fill="#3f3e47">Μαθαίνω παίζοντας</text>
+<!-- book -->
+<path d="M70 250 L200 270 L330 250 L330 300 L200 320 L70 300 Z" fill="#367a69"/>
+<path d="M80 240 L200 258 L200 308 L80 290 Z" fill="#fff"/><path d="M320 240 L200 258 L200 308 L320 290 Z" fill="#fff"/>
+<g stroke="#c9c6cf" stroke-width="3" stroke-linecap="round"><line x1="96" y1="256" x2="184" y2="269"/><line x1="96" y1="270" x2="184" y2="283"/><line x1="96" y1="284" x2="160" y2="293"/><line x1="216" y1="269" x2="304" y2="256"/><line x1="216" y1="283" x2="304" y2="270"/><line x1="216" y1="297" x2="280" y2="287"/></g>
+<!-- letter blocks -->
+<g font-family="Arial Rounded MT Bold,Arial,sans-serif" font-weight="700" text-anchor="middle">
+<rect x="78" y="150" width="62" height="62" rx="10" fill="#f2c94c" transform="rotate(-6 109 181)"/><text x="109" y="196" font-size="40" fill="#3f3e47" transform="rotate(-6 109 181)">Α</text>
+<rect x="148" y="140" width="62" height="62" rx="10" fill="#e07a5f"/><text x="179" y="186" font-size="40" fill="#fff">Β</text>
+<rect x="152" y="80" width="56" height="56" rx="10" fill="#5b8bd6" transform="rotate(5 180 108)"/><text x="180" y="122" font-size="36" fill="#fff" transform="rotate(5 180 108)">Γ</text>
+<!-- syllable cards -->
+<rect x="230" y="120" width="70" height="46" rx="8" fill="#fff" stroke="#4b4a54" stroke-width="3" transform="rotate(-8 265 143)"/><text x="265" y="153" font-size="26" fill="#9b2a45" transform="rotate(-8 265 143)">ΜΑ</text>
+<rect x="250" y="172" width="70" height="46" rx="8" fill="#fff" stroke="#4b4a54" stroke-width="3" transform="rotate(6 285 195)"/><text x="285" y="205" font-size="26" fill="#367a69" transform="rotate(6 285 195)">ΜΑ</text>
+<!-- numbers -->
+<text x="330" y="236" font-size="34" fill="#5b8bd6">3</text><text x="306" y="114" font-size="28" fill="#e07a5f">2</text><text x="60" y="128" font-size="30" fill="#367a69">1</text>
+</g>
+<!-- pencil -->
+<g transform="rotate(-35 300 345)"><rect x="230" y="333" width="110" height="20" rx="3" fill="#f2c94c"/><rect x="224" y="333" width="12" height="20" rx="3" fill="#e8b8dc"/><path d="M340 333 L362 343 L340 353 Z" fill="#f5d7b0"/><path d="M354 339.5 L362 343 L354 346.5 Z" fill="#3f3e47"/></g>
+</svg>

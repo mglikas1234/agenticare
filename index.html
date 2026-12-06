@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Λογοχώρος PLUS · Κέντρο ειδικών θεραπειών</title>
+<meta name="description" content="Λογοχώρος PLUS, σε συνεργασία με τον ΕΟΠΥΥ: λογοθεραπεία, εργοθεραπεία, θεραπεία σίτισης, ειδική διαπαιδαγώγηση, ψυχοθεραπεία, συμβουλευτική γονέων και δραματοθεραπεία στην Κυψέλη.">
+<link rel="icon" href="logohoros-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@600;700&family=Nunito:wght@600;700;800;900&family=Commissioner:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ζεστό, ήρεμο, επαγγελματικό· γονείς που ψάχνουν βοήθεια για το παιδί τους
+   IDEA: οι φούσκες ομιλίας ενός παιδικού βιβλίου, όπου κάθε υπηρεσία είναι μια «φωνή»
+   PICTURE: ομάδα φουσκών ομιλίας με γράμματα, σαν πρώτες λέξεις
+   COLOUR and TYPE: λευκό χαρτί, βαθύ μπλε μελάνι, ηλιόλουστο κίτρινο και κοράλλι· Nunito στρογγυλό για τίτλους, Commissioner για κείμενο
+   LAYOUT: πλήρεις ζώνες χρώματος, υπηρεσίες σε πλέγμα, επικοινωνία με μεγάλο τηλέφωνο */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#1c1b20);--soft:light-dark(#fdf2e9,#2a2630);--ink:light-dark(#3f3e47,#f2eff4);--mute:light-dark(#68656f,#b9b4bf);--line:light-dark(#eee6dd,#3a3842);--sun:#e8b8dc;--coral:#367a69;--deep:#3f3e47;--sky:#8bbab0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Commissioner,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Nunito,Commissioner,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+a{color:inherit}
+.band{padding:clamp(40px,6vw,88px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);max-width:1180px;margin:auto;flex-wrap:wrap}
+.logo{font-family:Nunito,sans-serif;font-weight:900;font-size:22px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo b{color:#9b2a45}
+.nav nav{display:flex;gap:12px;flex-wrap:wrap;font-weight:600;font-size:14px}.nav nav a{text-decoration:none;padding:10px 0}
+@media(max-width:600px){.nav{position:static}.nav .in{gap:8px}.nav nav{order:3;width:100%;flex-wrap:nowrap;overflow-x:auto;gap:16px}.nav nav a{flex:none}.nav .call{min-height:40px;padding:0 14px;font-size:15px}}
+@media(min-width:1240px){.nav .in{flex-wrap:nowrap;max-width:1360px}.nav nav{flex-wrap:nowrap;white-space:nowrap}}
+@media(min-width:821px) and (max-width:1239.98px){.nav nav{order:3;width:100%;justify-content:center}}
+.aicbtn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 14px 0 8px;border-radius:99px;background:#16224a;color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+.callwrap{display:flex;flex-direction:column;align-items:center;gap:2px}.aiclink{display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:700;color:var(--ink);text-decoration:none;padding:4px 8px;border-radius:8px;min-height:32px}.aiclink:hover{background:var(--soft)}.aiclink img{background:#16224a;border-radius:5px}
+.call{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:99px;background:var(--coral);color:#fff;text-decoration:none;font-weight:700;white-space:nowrap}
+</style>
+<header class="nav"><div class="in">
+<a class="logo" href="#top"><img src="logohoros-logo.png" alt="" width="48" height="48" style="border-radius:50%">Λογοχώρος <b>PLUS</b></a>
+<nav aria-label="Ενότητες"><a href="#ypiresies">Υπηρεσίες</a><a href="#omada">Ομάδα</a><a href="#goneis-paidia">Γονείς και παιδιά</a><a href="#drastiriotites">Δραστηριότητες</a><a href="#paichnidi">Παιχνίδι</a><a href="#pos">Πώς ξεκινάμε</a><a href="#aic">Ραντεβού</a><a href="#epikoinonia">Επικοινωνία</a></nav>
+<span class="callwrap"><a class="call" href="tel:+302108620234">210 862 0234</a><a class="aiclink" href="aic.html"><img src="aic-logo.svg" alt="" width="20" height="20">Σύστημα AIC</a></span>
+</div></header>
+
+<style>
+.hero{background:var(--bg);position:relative;overflow:hidden}
+.brush{display:inline-block;margin:0 0 14px;padding:8px 26px;font-family:Comfortaa,Nunito,sans-serif;font-weight:700;font-size:18px;color:#4b4a54;background:#e8b8dc;clip-path:polygon(2% 12%,10% 4%,24% 10%,40% 2%,58% 9%,74% 3%,90% 10%,99% 6%,96% 30%,100% 52%,95% 74%,99% 94%,84% 90%,66% 97%,48% 90%,30% 98%,14% 91%,1% 96%,4% 72%,0% 48%,3% 26%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:820px){.hero .in{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(38px,5.4vw,58px);font-weight:900}
+.hero h1 span{color:var(--coral)}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:56ch;margin:18px 0 26px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn2{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 20px;border-radius:99px;border:2px solid var(--ink);text-decoration:none;font-weight:700}
+.hero .call{min-height:48px;font-size:17px}
+.aicb{background:#16224a;color:#fff;border-color:light-dark(#16224a,#7fb8d9);padding:0 20px 0 10px}.aicb img{border-radius:6px}
+.addr{margin-top:22px;font-size:15px;color:var(--mute)}
+.art{width:100%;max-width:520px;justify-self:center}
+.art .b{transform-origin:center;animation:float 6s ease-in-out infinite}
+.art .b2{animation-delay:-2s}.art .b3{animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-8px)}}
+</style>
+<section class="band hero" id="top"><div class="in">
+<div>
+<p class="brush">λογοχώρος plus</p>
+<h1>Κέντρο ειδικών <span>θεραπειών</span></h1>
+<p style="margin:14px 0 0;font-family:Nunito,sans-serif;font-weight:800;font-size:clamp(20px,2.4vw,26px)">Κάθε παιδί βρίσκει τη φωνή του</p>
+<p class="lead">Ο Λογοχώρος PLUS είναι κέντρο ειδικών θεραπειών στην Κυψέλη: λογοθεραπεία, εργοθεραπεία, ειδική διαπαιδαγώγηση και ψυχολογική υποστήριξη. Στόχος μας είναι να συμβάλλουμε στην αναπτυξιακή και ψυχική υγεία κάθε ατόμου με ποιοτικές υπηρεσίες.</p>
+<p style="margin:0 0 10px;font-weight:700">Κλείστε ραντεβού τηλεφωνικά ή μέσω Τεχνητής Νοημοσύνης</p>
+<div class="btns"><a class="call" href="tel:+302108620234">Τηλεφωνικά · 210 862 0234</a><a class="btn2 aicb" href="book.html"><img src="aic-logo.svg" alt="" width="26" height="26">Μέσω Τεχνητής Νοημοσύνης</a></div>
+<p class="addr">Ταϋγέτου 8, Κυψέλη 113 64, Αθήνα · <b style="color:var(--ink)">Συνεργασία με ΕΟΠΥΥ</b></p>
+</div>
+<svg class="art" viewBox="0 0 520 460" role="img" aria-label="Λογότυπο Λογοχώρου PLUS ανάμεσα σε απαλά σχήματα, με τα σύμβολα σελιδοδείκτη, καρδιάς, ομιλίας και αποστολής">
+<path d="M330 10c90-14 180 40 186 130 6 82-60 150-142 150-70 0-120-42-140-100-26-78 20-168 96-180z" fill="#8bbab0"/>
+<path d="M20 150c70-30 170-10 210 60 40 72 20 180-50 220-74 42-170 20-190-60C-26 300-40 176 20 150z" fill="#fdf2e9"/>
+<path d="M118 192l14-6 22 4 26-5 30 4 28-4 32 4 30-3 28 4 26-4 22 3 18 2 6 8-8 6 8 7-6 7 6 8-12 6-24-2-28 4-30-3-32 4-28-3-30 4-26-3-28 3-22-3-14 2-8-8 8-6-8-7 6-7-6-8z" fill="#e8b8dc"/>
+<text x="266" y="222" text-anchor="middle" font-family="Comfortaa, Nunito, sans-serif" font-size="22" font-weight="700" fill="#4b4a54">@logohoros.plus</text>
+<g fill="#4b4a54" class="b"><g transform="translate(168 262) scale(1.15)"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></g><g transform="translate(232 262) scale(1.15)"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></g><g transform="translate(296 262) scale(1.15)"><path d="M24 7c10.5 0 19 7 19 15.5S34.5 38 24 38c-2.2 0-4.3-.3-6.2-.9L10 41.5l1.6-6.8C7.5 31.9 5 27.4 5 22.5 5 14 13.5 7 24 7z"/></g><g transform="translate(360 262) scale(1.15)"><path d="M43 7L9 18.5c-1.6.5-1.7 2.7-.2 3.4L20 27l5.2 13.7c.6 1.6 2.8 1.6 3.4 0z"/></g></g>
+<image href="logohoros-logo.png" x="372" y="320" width="130" height="130"/>
+</svg>
+</div></section>
+
+<style>
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.sec-h h2{background:linear-gradient(transparent 62%,#e8b8dc 62%,#e8b8dc 90%,transparent 90%);display:inline;font-size:clamp(30px,4vw,44px);font-weight:900}.sec-h p{margin:0;color:var(--mute);max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.svc{border:1px solid var(--line);border-radius:22px;padding:22px;background:var(--bg);text-decoration:none;display:flex;flex-direction:column}
+.svc:hover{border-color:var(--coral)}
+.svc h3{font-size:21px;font-weight:800;margin:14px 0 6px}.svc p{margin:0 0 12px;color:var(--mute);font-size:16px;flex:1}
+.more{font-weight:700;color:var(--coral);font-size:15px}
+.ic{width:52px;height:46px;flex:none}
+.dets{display:grid;gap:18px;margin-top:40px}
+.det{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;padding:28px;border-radius:24px;background:var(--soft)}
+@media(max-width:760px){.det{grid-template-columns:minmax(0,1fr);gap:12px}}
+.dh{display:flex;flex-direction:column;gap:12px}.dh h3{font-size:26px;font-weight:900}
+.db .dl{font-size:18px;margin:0 0 14px}.db h4{font-family:Nunito,sans-serif;font-size:17px;margin:14px 0 6px}
+.db ul{margin:0;padding-left:20px;columns:2;column-gap:28px}@media(max-width:600px){.db ul{columns:1}}
+.db li{margin:2px 0;break-inside:avoid}.db p{margin:0;color:var(--mute)}
+.areas{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}.areas span{background:var(--soft);border-radius:99px;padding:6px 14px;font-weight:600;font-size:15px}
+</style>
+<section class="band" id="ypiresies"><div class="in">
+<div class="sec-h"><h2>Υπηρεσίες</h2><p>Για παιδιά, εφήβους και ενήλικες, με εξατομικευμένο πρόγραμμα και στενή συνεργασία με την οικογένεια. Το κέντρο συνεργάζεται με τον ΕΟΠΥΥ.</p></div>
+<div class="grid"><a class="svc" href="#logo"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Λογοθεραπεία</h3><p>Αξιολόγηση και θεραπεία διαταραχών επικοινωνίας, λόγου και ομιλίας.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#ergo"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Εργοθεραπεία</h3><p>Ανάπτυξη δεξιοτήτων για την καθημερινότητα, το παιχνίδι και το σχολείο.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#prime"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 7c10.5 0 19 7 19 15.5S34.5 38 24 38c-2.2 0-4.3-.3-6.2-.9L10 41.5l1.6-6.8C7.5 31.9 5 27.4 5 22.5 5 14 13.5 7 24 7z"/></svg><h3>Πρώιμη παρέμβαση</h3><p>Έγκαιρη στήριξη στα πρώτα χρόνια ζωής του παιδιού.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#siti"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M43 7L9 18.5c-1.6.5-1.7 2.7-.2 3.4L20 27l5.2 13.7c.6 1.6 2.8 1.6 3.4 0z"/></svg><h3>Θεραπεία σίτισης</h3><p>Με το SOS Approach to Feeding, για παιδιά με δυσκολίες σίτισης και επιλεκτικότητα.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#eidiki"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Ειδική διαπαιδαγώγηση και μαθησιακές δυσκολίες</h3><p>Ειδικό μαθησιακό πρόγραμμα για παιδιά με μαθησιακές δυσκολίες.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#psycho"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Ψυχοθεραπεία παιδιών και εφήβων</h3><p>Ψυχολογική υποστήριξη για παιδιά, εφήβους και ενήλικες.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#goneis"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 7c10.5 0 19 7 19 15.5S34.5 38 24 38c-2.2 0-4.3-.3-6.2-.9L10 41.5l1.6-6.8C7.5 31.9 5 27.4 5 22.5 5 14 13.5 7 24 7z"/></svg><h3>Συμβουλευτική γονέων</h3><p>Καθοδήγηση και στήριξη των γονιών σε κάθε βήμα της θεραπείας.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#drama"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M43 7L9 18.5c-1.6.5-1.7 2.7-.2 3.4L20 27l5.2 13.7c.6 1.6 2.8 1.6 3.4 0z"/></svg><h3>Δραματοθεραπεία</h3><p>Έκφραση και επεξεργασία συναισθημάτων μέσα από το παιχνίδι ρόλων.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#omades" style="background:linear-gradient(var(--bg),var(--bg)) padding-box"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Ομαδικά προγράμματα</h3><p>Kids Yoga, Messy, Sensory και Clay play.</p><span class="more">Περισσότερα</span></a><a class="svc" href="#epopteia"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Εποπτείες</h3><p>Επαγγελματική εποπτεία για θεραπευτές.</p><span class="more">Περισσότερα</span></a></div>
+<div class="areas" aria-label="Τομείς εξειδίκευσης"><span>Τραυλισμός</span><span>Αυτισμός</span><span>Διαταραχές ομιλίας και άρθρωσης</span><span>Γλωσσικές διαταραχές</span><span>Μαθησιακές δυσκολίες</span><span>Διαταραχές φωνής</span></div>
+<div class="dets"><article class="det" id="logo"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Λογοθεραπεία</h3><figure style="margin:8px 0 0"><img src="pyramida-logou.jpg" alt="Πυραμίδα ανάπτυξης λόγου και ομιλίας: προγλωσσικές δεξιότητες, συγκέντρωση και προσοχή, παιχνίδι, κατανόηση, έκφραση, πραγματολογία, ήχοι ομιλίας" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Η λογοθεραπεία βοηθά παιδιά και ενήλικες να επικοινωνούν με άνεση: να προφέρουν σωστά, να καταλαβαίνουν, να εκφράζονται και να μιλούν με ροή.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Καθυστέρηση στην ανάπτυξη του λόγου</li><li>Διαταραχές άρθρωσης και φωνολογίας</li><li>Τραυλισμός και διαταραχές ροής</li><li>Γλωσσικές διαταραχές, κατανόηση και έκφραση</li><li>Επικοινωνία σε παιδιά στο φάσμα του αυτισμού</li><li>Διαταραχές φωνής</li></ul><h4>Πώς δουλεύουμε</h4><p>Ξεκινάμε με αξιολόγηση και ορίζουμε συγκεκριμένους στόχους. Οι συνεδρίες βασίζονται στο παιχνίδι για τα μικρά παιδιά, και οι γονείς παίρνουν ασκήσεις για το σπίτι.</p></div></article><article class="det" id="ergo"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Εργοθεραπεία</h3><figure style="margin:8px 0 0"><img src="aisthitiriako.jpg" alt="Αφίσα Λογοχώρου PLUS: όταν καταγράφεται ένα αισθητηριακό ερέθισμα, οι νευρώνες σχηματίζουν νέες συνάψεις στον εγκέφαλο." width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Η εργοθεραπεία στηρίζει το παιδί ώστε να γίνει πιο αυτόνομο στις καθημερινές του δραστηριότητες: στο ντύσιμο, στο φαγητό, στη γραφή, στο παιχνίδι.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Λεπτή και αδρή κινητικότητα</li><li>Γραφοκινητικές δυσκολίες και λαβή μολυβιού</li><li>Αισθητηριακή επεξεργασία και ρύθμιση</li><li>Προσοχή, οργάνωση και συγκέντρωση</li><li>Αυτοεξυπηρέτηση και αυτονομία</li></ul><h4>Πώς δουλεύουμε</h4><p>Με αξιολόγηση και δομημένο πρόγραμμα δραστηριοτήτων, σε χώρο που ενθαρρύνει την κίνηση και την εξερεύνηση.</p></div></article><article class="det" id="prime"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 7c10.5 0 19 7 19 15.5S34.5 38 24 38c-2.2 0-4.3-.3-6.2-.9L10 41.5l1.6-6.8C7.5 31.9 5 27.4 5 22.5 5 14 13.5 7 24 7z"/></svg><h3>Πρώιμη παρέμβαση</h3></div><div class="db"><p class="dl">Τα πρώτα χρόνια είναι καθοριστικά για την ανάπτυξη. Η έγκαιρη παρέμβαση αξιοποιεί αυτό το παράθυρο και στηρίζει παιδί και οικογένεια από νωρίς.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Βρέφη και νήπια με αναπτυξιακές καθυστερήσεις</li><li>Παιδιά που αργούν να μιλήσουν</li><li>Οικογένειες που ανησυχούν για την ανάπτυξη του παιδιού τους</li></ul><h4>Πώς δουλεύουμε</h4><p>Δουλεύουμε μέσα από το παιχνίδι, με τους γονείς ενεργά μέσα στη συνεδρία.</p></div></article><article class="det" id="siti"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M43 7L9 18.5c-1.6.5-1.7 2.7-.2 3.4L20 27l5.2 13.7c.6 1.6 2.8 1.6 3.4 0z"/></svg><h3>Θεραπεία σίτισης</h3><figure style="margin:8px 0 0"><img src="sos-feeding.jpg" alt="SOS Approach to Feeding (Sequential Oral Sensory, Διαδοχική Στοματική Αισθητηριακή): όταν τα παιδιά δεν τρώνε, επιλεκτικότητα ενάντι προβληματικής σίτισης" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Για παιδιά που δυσκολεύονται να φάνε, να δοκιμάσουν νέες τροφές ή να μασήσουν. Εφαρμόζουμε το <b>SOS Approach to Feeding</b> (Sequential Oral Sensory, Διαδοχική Στοματική Αισθητηριακή προσέγγιση), που ξεχωρίζει την απλή επιλεκτικότητα από την προβληματική σίτιση.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Επιλεκτική σίτιση</li><li>Δυσκολίες στη μάσηση και στην κατάποση</li><li>Αισθητηριακή αποστροφή σε υφές και γεύσεις</li><li>Μετάβαση σε στερεές τροφές</li></ul><h4>Πώς δουλεύουμε</h4><ul style="columns:1"><li>Μετατρέπουμε τις ώρες των γευμάτων σε στιγμές χαράς και προόδου.</li><li>Εξερευνούμε νέες γεύσεις, ώστε κάθε γεύμα να γίνεται περιπέτεια ανακάλυψης και θετικών εμπειριών με το φαγητό.</li><li>Καλλιεργούμε τους δεσμούς παιδιών και γονέων σε όλο το «τροφικό ταξίδι».</li><li>Τα παιδιά ανακαλύπτουν τη χαρά του φαγητού με αυτοπεποίθηση και ενθουσιασμό.</li></ul></div></article><article class="det" id="eidiki"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Ειδική διαπαιδαγώγηση και μαθησιακές δυσκολίες</h3><figure style="margin:8px 0 0"><img src="mathisiakes.svg" alt="Μαθαίνω παίζοντας: κύβοι γραμμάτων, κάρτες συλλαβών, αριθμοί, βιβλίο και μολύβι" width="400" height="400" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Εξατομικευμένη εκπαιδευτική στήριξη για παιδιά που δυσκολεύονται στην ανάγνωση, στη γραφή, στην ορθογραφία ή στα μαθηματικά.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Δυσλεξία και ειδικές μαθησιακές δυσκολίες</li><li>Δυσκολίες στην ανάγνωση και στην κατανόηση κειμένου</li><li>Ορθογραφία και γραπτή έκφραση</li><li>Οργάνωση μελέτης</li></ul><h4>Πώς δουλεύουμε</h4><p>Με διδακτικές τεχνικές προσαρμοσμένες στον τρόπο που μαθαίνει κάθε παιδί, και επικοινωνία με το σχολείο όπου χρειάζεται.</p><h4>Μαθαίνουμε παίζοντας</h4><p>Το παιχνίδι κάνει τη μάθηση πιο ευχάριστη και κρατά την προσοχή του παιδιού. Μερικά παραδείγματα από αυτά που αξιοποιούμε:</p><ul><li><b>Κάρτες γραμμάτων και συλλαβών:</b> για τη φωνολογική ενημερότητα και την αποκωδικοποίηση.</li><li><b>Παιχνίδια με ομοιοκαταληξίες και λέξεις:</b> για τους ήχους της γλώσσας και το λεξιλόγιο.</li><li><b>Επιτραπέζια και παιχνίδια με κάρτες</b>, όπως το Dobble: για την προσοχή, την οπτική αντίληψη, την ταχύτητα και την περιγραφή.</li><li><b>Παιχνίδια μνήμης και σειροθέτησης:</b> για την εργαζόμενη μνήμη και την οργάνωση.</li><li><b>Παιχνίδια με αριθμούς και υλικά που πιάνουμε στα χέρια:</b> για την αίσθηση του αριθμού και τις μαθηματικές έννοιες.</li></ul><div class="detpics" style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px"><img src="dobble.jpg" alt="Dobble: παιχνίδι με κάρτες για προσοχή και γλώσσα" width="720" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px"><img src="dobble-parallages.jpg" alt="Παραλλαγές του Dobble για γλωσσική ανάπτυξη" width="720" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px"><img src="kerdizoume-chanontas.jpg" alt="Κερδίζουμε, χάνοντας; Παιχνίδι στον Λογοχώρο PLUS" width="720" height="720" loading="lazy" style="width:100%;height:auto;border-radius:14px"></div><p style="margin-top:10px"><a href="#paichnidi">Δείτε και τα στάδια ανάπτυξης του παιχνιδιού →</a></p></div></article><article class="det" id="psycho"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Ψυχοθεραπεία παιδιών και εφήβων</h3><figure style="margin:8px 0 0"><img src="perissoteres-idees.jpg" alt="Εικονογράφηση: θεραπεύτρια μιλά με παιδί καθισμένο σε πουφ. Για περισσότερες ιδέες: logohorosplus.gr" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Ένας ασφαλής χώρος για να εκφράσει το παιδί ή ο έφηβος ό,τι το απασχολεί και να βρει τρόπους να το διαχειριστεί.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Άγχος και φόβοι</li><li>Δυσκολίες συμπεριφοράς</li><li>Συναισθηματική ρύθμιση</li><li>Αυτοεκτίμηση</li><li>Αλλαγές στην οικογένεια ή στο σχολείο</li></ul><h4>Πώς δουλεύουμε</h4><p>Με τεχνικές κατάλληλες για την ηλικία, όπως το παιχνίδι και η ζωγραφική για τα μικρότερα παιδιά.</p></div></article><article class="det" id="goneis"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 7c10.5 0 19 7 19 15.5S34.5 38 24 38c-2.2 0-4.3-.3-6.2-.9L10 41.5l1.6-6.8C7.5 31.9 5 27.4 5 22.5 5 14 13.5 7 24 7z"/></svg><h3>Συμβουλευτική γονέων</h3><figure style="margin:8px 0 0"><img src="glossiki-anaptyxi-goneis.jpg" alt="Γλωσσική ανάπτυξη και γονείς" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure><figure style="margin:8px 0 0"><img src="symvoules-goneon-1.jpg" alt="Συμβουλές για γονείς: αυξήστε τον χρόνο αναμονής, καθίστε πρόσωπο με πρόσωπο, επεκτείνετε την ομιλία του παιδιού" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure><figure style="margin:8px 0 0"><img src="symvoules-goneon.jpg" alt="Συμβουλές για γονείς: δώστε του επιλογές, μιμηθείτε και ακολουθήστε το παιδί, δημιουργήστε λεκτικές ρουτίνες" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure><figure style="margin:8px 0 0"><img src="symvoules-goneon-3.jpg" alt="Συμβουλές για γονείς 07–09" width="800" height="800" loading="lazy" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Οι γονείς είναι οι πιο σημαντικοί συνεργάτες της θεραπείας. Η συμβουλευτική τους δίνει γνώση, εργαλεία και στήριξη.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Κατανόηση των δυσκολιών του παιδιού</li><li>Τρόποι στήριξης στο σπίτι</li><li>Διαχείριση συμπεριφοράς</li><li>Στήριξη του ίδιου του γονιού</li></ul><h4>9 μικρές συμβουλές για το σπίτι</h4><ol style="margin:0;padding-left:22px"><li><b>Αυξήστε τον χρόνο αναμονής:</b> περιμένετε λίγα δευτερόλεπτα για να απαντήσει το παιδί, πριν μιλήσετε εσείς.</li><li><b>Καθίστε πρόσωπο με πρόσωπο:</b> στο ύψος του παιδιού, ώστε να βλέπει το στόμα και την έκφρασή σας.</li><li><b>Επεκτείνετε την ομιλία του παιδιού:</b> αν πει «μπάλα», πείτε «κόκκινη μπάλα».</li><li><b>Δώστε του επιλογές:</b> «θέλεις μήλο ή μπανάνα;» αντί για ερώτηση που απαντιέται με ένα «ναι».</li><li><b>Μιμηθείτε και ακολουθήστε το παιδί:</b> παίξτε αυτό που διαλέγει και επαναλάβετε τους ήχους και τις λέξεις του.</li><li><b>Δημιουργήστε λεκτικές ρουτίνες:</b> ίδιες φράσεις στις ίδιες καθημερινές στιγμές, στο ντύσιμο, στο φαγητό, στον ύπνο.</li><li><b>Διαβάστε μαζί βιβλία:</b> δείξτε τις εικόνες, ονομάστε τα πράγματα και αφήστε το παιδί να «διαβάσει» κι αυτό.</li><li><b>Τραγουδήστε:</b> τα τραγούδια και τα ρυθμικά παιχνίδια βοηθούν τον ρυθμό, τη μνήμη και τους ήχους της γλώσσας.</li><li><b>Εμπλέξτε το παιδί σε δουλειές του σπιτιού:</b> μαγείρεμα, ψώνια, τακτοποίηση, και μιλήστε για ό,τι κάνετε μαζί.</li></ol><h4>Πώς δουλεύουμε</h4><p>Με ατομικές συναντήσεις, τακτική ενημέρωση για την πρόοδο και σεμινάρια για γονείς στον χώρο του κέντρου, όπως το «Όρια και πειθαρχία».</p></div></article><article class="det" id="drama"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M43 7L9 18.5c-1.6.5-1.7 2.7-.2 3.4L20 27l5.2 13.7c.6 1.6 2.8 1.6 3.4 0z"/></svg><h3>Δραματοθεραπεία</h3></div><div class="db"><p class="dl">Η δραματοθεραπεία χρησιμοποιεί τον ρόλο, την ιστορία και το θεατρικό παιχνίδι για να βοηθήσει το παιδί να εκφραστεί και να επικοινωνήσει.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Κοινωνικές δεξιότητες</li><li>Έκφραση συναισθημάτων</li><li>Αυτοπεποίθηση</li><li>Επικοινωνία με τους συνομηλίκους</li></ul><h4>Πώς δουλεύουμε</h4><p>Ατομικά ή σε μικρές ομάδες, σε κλίμα αποδοχής.</p></div></article><article class="det" id="omades"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M12 6h24a3 3 0 0 1 3 3l-2 32c0 2-2 3-3.5 1.6L24 32l-9.5 10.6C13 44 11 43 11 41L9 9a3 3 0 0 1 3-3z"/></svg><h3>Ομαδικά προγράμματα</h3><figure style="margin:8px 0 0"><img src="yoga-paidia.jpg" alt="Αφίσα Λογοχώρου PLUS: Yoga για παιδιά, για ΔΕΠ-Υ, αυτισμό, σύνδρομο Down, κινητικές και μαθησιακές δυσκολίες" width="900" height="1136" style="width:100%;max-width:320px;height:auto;border-radius:16px;display:block"></figure></div><div class="db"><p class="dl">Ομαδικά προγράμματα όπου τα παιδιά κινούνται, εξερευνούν υλικά και αισθήσεις, και μαθαίνουν να συνεργάζονται.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Yoga για παιδιά: κίνηση, ισορροπία και χαλάρωση, και για παιδιά με ΔΕΠ-Υ, αυτισμό, σύνδρομο Down, κινητικές και μαθησιακές δυσκολίες</li><li>Messy και Sensory play: εξερεύνηση υφών και αισθήσεων</li><li>Clay play: δημιουργία με πηλό και λεπτή κινητικότητα</li><li>Ομαδικές δραστηριότητες κοινωνικών δεξιοτήτων</li></ul><h4>Πώς δουλεύουμε</h4><p>Σε μικρές ομάδες, με θεραπευτές του κέντρου.</p></div></article><article class="det" id="epopteia"><div class="dh"><svg class="ic" viewBox="0 0 48 48" aria-hidden="true" fill="#4b4a54"><path d="M24 42S6 31 6 18.5C6 12 11 7 17 7c3.2 0 5.6 1.6 7 4 1.4-2.4 3.8-4 7-4 6 0 11 5 11 11.5C42 31 24 42 24 42z"/></svg><h3>Εποπτείες</h3></div><div class="db"><p class="dl">Εποπτεία για συναδέλφους θεραπευτές που θέλουν να συζητήσουν περιστατικά και να αναπτυχθούν επαγγελματικά.</p><h4>Σε ποιους απευθύνεται</h4><ul><li>Νέοι θεραπευτές</li><li>Συζήτηση περιστατικών</li><li>Επαγγελματική ανάπτυξη</li></ul><h4>Πώς δουλεύουμε</h4><p>Ατομικές ή ομαδικές συναντήσεις εποπτείας.</p></div></article></div>
+</div></section>
+
+<style>
+.team{background:var(--deep);color:#fff}
+.team .sec-h p{color:#ece8ef}
+.cvs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px}
+.cv{background:#5a5964;border-radius:24px;padding:28px}
+.cvh{display:flex;gap:18px;align-items:center;margin-bottom:18px}
+.av{flex:none;width:80px;height:80px;border-radius:50%;display:grid;place-items:center;font-family:Nunito,sans-serif;font-weight:900;font-size:28px;color:#3f3e47}
+.cv h3{font-size:25px}.cvh p{margin:4px 0 0;color:#ece8ef}
+.cv dl{margin:0;display:grid;gap:12px}.cv dt{font-family:Nunito,sans-serif;font-weight:800;color:#e8b8dc;font-size:15px}.cv dd{margin:2px 0 0;color:#f4f1f6}
+.todo{display:inline-block;background:#6a6873;border:1px dashed #b3afb9;border-radius:8px;padding:0 8px;color:#ece8ef;font-size:14px}
+</style>
+<section class="band team" id="omada"><div class="in">
+<div class="sec-h"><h2>Η ομάδα</h2><p>Ο Λογοχώρος PLUS ιδρύθηκε από τη λογοθεραπεύτρια Αθηνά Κόνιαρη και σήμερα τον συνδιευθύνει μαζί με τη λογοθεραπεύτρια Αγγελική Γλύκα. Και οι δύο έχουν πολύ μεγάλη εμπειρία και δουλεύουν μαζί με ομάδα θεραπευτών: εργοθεραπευτές, ειδικούς παιδαγωγούς, ψυχολόγους και δραματοθεραπευτές.</p></div>
+<div class="cvs"><article class="cv"><div class="cvh"><div class="av" style="background:#e8b8dc" aria-hidden="true">ΑΚ</div><div><h3>Αθηνά Κόνιαρη</h3><p>Λογοθεραπεύτρια · ιδρύτρια και συνδιευθύντρια</p></div></div><dl><div><dt>Ρόλος</dt><dd>Ιδρύτρια του Λογοχώρου PLUS. Συνδιευθύνει το κέντρο με την Αγγελική Γλύκα και συντονίζει την ομάδα θεραπευτών και τα θεραπευτικά προγράμματα.</dd></div><div><dt>Εμπειρία</dt><dd>Πολύ μεγάλη εμπειρία στη λογοθεραπεία παιδιών. <span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Σπουδές</dt><dd><span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Μεταπτυχιακά και εξειδίκευση</dt><dd><span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Επιμόρφωση</dt><dd><span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Τομείς</dt><dd>Διαταραχές λόγου και ομιλίας, τραυλισμός, γλωσσικές διαταραχές, εποπτεία θεραπευτών</dd></div></dl></article><article class="cv"><div class="cvh"><div class="av" style="background:#8bbab0" aria-hidden="true">ΑΓ</div><div><h3>Αγγελική Γλύκα</h3><p>Λογοθεραπεύτρια · συνδιευθύντρια</p></div></div><dl><div><dt>Ρόλος</dt><dd>Συνδιευθύνει τον Λογοχώρο PLUS με την ιδρύτρια Αθηνά Κόνιαρη. Λογοθεραπεύτρια σε παιδιά και ενήλικες.</dd></div><div><dt>Εμπειρία</dt><dd>Πολύ μεγάλη εμπειρία στη λογοθεραπεία. <span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Σπουδές</dt><dd><span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Μεταπτυχιακά και εξειδίκευση</dt><dd><span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Επιμόρφωση</dt><dd>Σεμινάρια φωνοθεραπείας Α΄ και Β΄ επιπέδου (IVT, 2023). <span class="todo">[προς συμπλήρωση]</span></dd></div><div><dt>Τομείς</dt><dd>Διαταραχές λόγου και ομιλίας, διαταραχές φωνής, γλωσσικές διαταραχές</dd></div></dl></article></div>
+</div></section>
+
+<style>
+.insta{background:var(--soft)}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.gal a{flex:0 0 min(300px,78%);scroll-snap-align:start;border-radius:20px;overflow:hidden;display:block;background:var(--bg);border:1px solid var(--line)}
+.gal img{width:100%;height:auto;display:block;aspect-ratio:1/1;object-fit:cover}
+.galnav{display:flex;gap:8px}.galnav button{min-height:44px;min-width:44px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+</style>
+<section class="band insta" id="instagram"><div class="in">
+<div class="sec-h"><h2>Από το Instagram μας</h2><div class="galnav"><button type="button" data-g="-1" aria-label="Προηγούμενη">‹</button><button type="button" data-g="1" aria-label="Επόμενη">›</button></div></div>
+<div class="gal" id="gal">
+<a href="https://www.instagram.com/logohoros.plus/"><img src="yoga-paidia.jpg" alt="Yoga για παιδιά: ΔΕΠ-Υ, αυτισμός, σύνδρομο Down, κινητικές και μαθησιακές δυσκολίες" loading="lazy" style="object-position:top"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="autismos-apodochi.jpg" alt="Αποδοχή, όχι απλώς ανοχή. Ο αυτισμός είναι διαφορετικότητα, όχι ασθένεια." loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="aisthitiriako.jpg" alt="Αισθητηριακά ερεθίσματα και νέες συνάψεις στον εγκέφαλο" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="pyramida-logou.jpg" alt="Πυραμίδα ανάπτυξης λόγου και ομιλίας" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="sos-feeding.jpg" alt="SOS Approach to Feeding: όταν τα παιδιά δεν τρώνε" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="sos-feeding-ofeli.jpg" alt="Μέσω του SOS Approach to Feeding: γεύματα χαράς, νέες γεύσεις, δεσμοί γονέων και παιδιών" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="symvoules-goneon-1.jpg" alt="Συμβουλές για γονείς 01–03" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="symvoules-goneon.jpg" alt="Συμβουλές για γονείς" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="perissoteres-idees.jpg" alt="Για περισσότερες ιδέες" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="dobble.jpg" alt="Dobble: παραλλαγές για γλωσσική ανάπτυξη" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="oria-fred-rogers.jpg" alt="Did you know? Κανόνες και όρια" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="akolouthise-ideas.jpg" alt="Ακολούθησέ μας για περισσότερες ιδέες" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="paichnidi-stadia.jpg" alt="Τα στάδια ανάπτυξης του παιχνιδιού" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="kerdizoume-chanontas.jpg" alt="Κερδίζουμε, χάνοντας;" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="xmas-kataskeves.jpg" alt="Χριστουγεννιάτικες κατασκευές" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="xmas-ergastiri.jpg" alt="Το Χριστουγεννιάτικο Εργαστήρι" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="xmas-paichnidia.jpg" alt="Παιχνίδια στο εργαστήρι" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="xmas-ai-vasilis.jpg" alt="Η επίσκεψη του Αϊ-Βασίλη" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="seminario-oria.jpg" alt="Σεμινάριο «Όρια και πειθαρχία» για γονείς" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="glossiki-anaptyxi-goneis.jpg" alt="Γλωσσική ανάπτυξη και γονείς" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="symvoules-goneon-3.jpg" alt="Συμβουλές για γονείς 07–09" loading="lazy"></a>
+<a href="https://www.instagram.com/logohoros.plus/"><img src="akolouthise-mas.jpg" alt="Ακολούθησέ μας για περισσότερες ιδέες: @logohoros.plus" loading="lazy"></a>
+</div>
+<p style="margin:16px 0 0"><a href="https://www.instagram.com/logohoros.plus/" style="font-weight:800">Ακολουθήστε μας στο Instagram · @logohoros.plus</a></p>
+</div></section>
+<script>{const g=document.getElementById('gal');document.querySelectorAll('[data-g]').forEach(b=>b.addEventListener('click',()=>g.scrollBy({left:(+b.dataset.g)*g.clientWidth*0.8,behavior:'smooth'})));}</script>
+
+<style>
+.fam{background:var(--soft)}
+.fam .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:center}
+@media(max-width:820px){.fam .in{grid-template-columns:minmax(0,1fr)}}
+.fam .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fam .pics img{width:100%;height:auto;border-radius:20px;display:block}
+.fam h2{font-size:clamp(30px,4vw,44px);font-weight:900;background:linear-gradient(transparent 62%,#e8b8dc 62%,#e8b8dc 90%,transparent 90%);display:inline}
+.fam ul{padding-left:20px}.fam li{margin:6px 0}
+.btn3{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:99px;background:#367a69;color:#fff;text-decoration:none;font-weight:700;margin-top:8px}
+</style>
+<section class="band fam" id="goneis-paidia"><div class="in">
+<div><p class="brush" style="margin-bottom:14px">γονείς και παιδιά</p><br><h2>Γονείς και παιδιά… κάπου θα συναντηθούμε</h2>
+<p style="margin:18px 0 8px;font-size:18px">Η γλωσσική ανάπτυξη του παιδιού ξεκινά και συνεχίζεται στο σπίτι. Γι’ αυτό στον Λογοχώρο PLUS οι γονείς είναι μέλη της θεραπευτικής ομάδας.</p>
+<ul><li><b>Σεμινάρια για γονείς</b> στον χώρο του κέντρου, όπως το σεμινάριο «Όρια και πειθαρχία».</li><li><b>Ιδέες για τη γλωσσική ανάπτυξη</b> στην καθημερινότητα: διάβασμα, τραγούδι, παιχνίδι, δουλειές του σπιτιού.</li><li><b>Συμβουλευτική γονέων</b> σε κάθε βήμα της θεραπείας.</li></ul>
+<a class="btn3" href="#goneis">9 συμβουλές για το σπίτι</a><figure style="margin:22px 0 0;max-width:360px"><img src="oria-fred-rogers.jpg" alt="Did you know? Οι καλοί κανόνες και τα όρια είναι λογικά, πρακτικά, συνεπή και έκφραση αγάπης (Fred Rogers)" width="720" height="720" loading="lazy" style="width:100%;height:auto;border-radius:20px;display:block"><figcaption style="font-size:14px;color:var(--muted,#6b6a73);margin-top:6px">Το ξέρατε; Τα καλά όρια είναι συνεπή, ταιριάζουν στις δυνατότητες του παιδιού και δείχνουν αγάπη.</figcaption></figure></div>
+<div class="pics"><img src="seminario-oria.jpg" alt="Σεμινάριο «Όρια και πειθαρχία» για γονείς στον χώρο του Λογοχώρου PLUS" width="800" height="800" loading="lazy" style="grid-column:1/-1"><img src="glossiki-anaptyxi-goneis.jpg" alt="Γλωσσική ανάπτυξη και γονείς: ας δούμε μερικές ιδέες" width="800" height="800" loading="lazy"><img src="symvoules-goneon-3.jpg" alt="Συμβουλές για γονείς 07–09: διαβάστε μαζί βιβλία, τραγουδήστε, εμπλέξτε το παιδί σε δουλειές του σπιτιού" width="800" height="800" loading="lazy"></div>
+</div></section>
+
+<style>
+.act{background:#fff}
+.act .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:36px;align-items:center}
+@media(max-width:820px){.act .in{grid-template-columns:minmax(0,1fr)}}
+.act .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.act .pics img{width:100%;height:auto;border-radius:20px;display:block;box-shadow:0 6px 20px rgba(63,62,71,.10)}
+.act h2{font-size:clamp(30px,4vw,44px);font-weight:900;background:linear-gradient(transparent 62%,#8bbab0 62%,#8bbab0 90%,transparent 90%);display:inline}
+.act ul{padding-left:20px}.act li{margin:6px 0}
+@media(prefers-color-scheme:dark){.act{background:transparent}}
+</style>
+<section class="band act" id="drastiriotites"><div class="in">
+<div><p class="brush" style="margin-bottom:14px">δραστηριότητες χώρου</p><br><h2>Δραστηριότητες στον χώρο μας</h2>
+<p style="margin:18px 0 8px;font-size:18px">Ο Λογοχώρος PLUS δεν είναι μόνο χώρος θεραπείας. Είναι και χώρος συνάντησης για παιδιά και γονείς, με εκδηλώσεις μέσα στη χρονιά.</p>
+<h3 style="margin:18px 0 6px;color:#9b2a45">Το Χριστουγεννιάτικο Εργαστήρι μας</h3>
+<ul><li><b>Πάρτι, παιχνίδια, κατασκευές</b> για τα μικρά αστεράκια.</li><li><b>Χειροτεχνίες:</b> ζωγραφίσαμε χριστουγεννιάτικες μπάλες και στολίσαμε τον χώρο μας.</li><li><b>Παιχνίδι και κέρασμα</b> όλοι μαζί, σε μικρές ομάδες.</li><li><b>Ο Αϊ-Βασίλης</b> μας επισκέφθηκε και έφερε χαμόγελα.</li><li><b>Για τους γονείς:</b> παράλληλα, συνάντηση και συζήτηση με τις θεραπεύτριες.</li></ul>
+<p style="margin-top:12px;color:var(--muted,#6b6a73)">Δείτε περισσότερες στιγμές στο <a href="https://www.instagram.com/logohoros.plus/">@logohoros.plus</a>.</p></div>
+<div class="pics"><img src="xmas-kataskeves.jpg" alt="Πάρτι, παιχνίδια και κατασκευές για τα μικρά αστεράκια: παιδιά ζωγραφίζουν χριστουγεννιάτικες μπάλες" width="800" height="800" loading="lazy"><img src="xmas-ergastiri.jpg" alt="Το Χριστουγεννιάτικο Εργαστήρι: σεμινάριο γονέων και κατασκευές για παιδιά" width="800" height="800" loading="lazy"><img src="xmas-paichnidia.jpg" alt="Παιδιά παίζουν, ζωγραφίζουν και τρώνε μαζί στο εργαστήρι" width="800" height="800" loading="lazy"><img src="xmas-ai-vasilis.jpg" alt="Η επίσκεψη του Αϊ-Βασίλη στον Λογοχώρο PLUS" width="800" height="800" loading="lazy"></div>
+</div></section>
+
+<style>
+.pl{background:var(--soft)}
+.pl h2{font-size:clamp(30px,4vw,44px);font-weight:900;background:linear-gradient(transparent 62%,#f2d9a6 62%,#f2d9a6 90%,transparent 90%);display:inline}
+.pl .top{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:32px;align-items:center}
+.pl .top img{width:100%;max-width:340px;height:auto;border-radius:20px;justify-self:end}
+.stgs{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 16px;margin-top:26px}
+.stg{flex:0 0 min(300px,80vw);scroll-snap-align:start;background:var(--bg);border-radius:22px;overflow:hidden;box-shadow:0 6px 20px rgba(63,62,71,.10);display:flex;flex-direction:column}
+.stg img{width:100%;height:auto;display:block}
+.stg div{padding:14px 18px 18px}
+.stg .age{display:inline-block;background:#e8b8dc;color:#3f3e47;border-radius:99px;padding:3px 12px;font-size:14px}
+.stg h3{margin:10px 0 6px;font-size:19px} .stg p{margin:6px 0;font-size:15.5px} .stg .ideas{color:var(--muted,#6b6a73)}
+.win{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center;margin-top:44px}
+.win img{width:100%;height:auto;border-radius:20px;display:block}
+.win h3{font-size:26px;margin:0 0 10px;color:#9b2a45}
+@media(max-width:820px){.pl .top,.win{grid-template-columns:minmax(0,1fr)}.pl .top img{justify-self:start}}
+</style>
+<section class="band pl" id="paichnidi">
+<div class="top"><div><p class="brush" style="margin-bottom:14px">παιχνίδι</p><br><h2>Τα στάδια ανάπτυξης του παιχνιδιού</h2>
+<p style="margin:18px 0 0;font-size:18px">Το παιχνίδι είναι η «γλώσσα» του παιδιού. Μέσα από αυτό μαθαίνει να επικοινωνεί, να σκέφτεται, να μοιράζεται και να εκφράζεται. Κάθε ηλικία έχει το δικό της είδος παιχνιδιού, και στον Λογοχώρο PLUS το αξιοποιούμε στις θεραπείες μας.</p>
+<p style="margin:10px 0 0;color:var(--muted,#6b6a73)">Σύρετε τις κάρτες για να δείτε τα 5 στάδια και ιδέες για παιχνίδια.</p></div>
+<img src="paichnidi-stadia.jpg" alt="Τα στάδια ανάπτυξης του παιχνιδιού" width="720" height="720" loading="lazy"></div>
+<div class="stgs" tabindex="0" aria-label="Τα 5 στάδια του παιχνιδιού"><article class="stg"><img src="paichnidi-01.jpg" alt="01: Εξερευνητικό, αισθητηριακό παιχνίδι, 1–12 μηνών" width="720" height="720" loading="lazy"><div><span class="age"><b>01</b> 1–12 μηνών</span><h3>Εξερευνητικό, αισθητηριακό παιχνίδι</h3><p>Το μωρό γνωρίζει τον κόσμο με τις αισθήσεις: αγγίζει, κουνάει, βάζει στο στόμα.</p><p class="ideas"><b>Ιδέες:</b> κουδουνίστρα, λούτρινο αρκουδάκι, τουβλάκια, μπάλα, κούκλα</p></div></article><article class="stg"><img src="paichnidi-02.jpg" alt="02: Λειτουργικό παιχνίδι, 12–18 μηνών" width="720" height="720" loading="lazy"><div><span class="age"><b>02</b> 12–18 μηνών</span><h3>Λειτουργικό παιχνίδι</h3><p>Το παιδί χρησιμοποιεί τα αντικείμενα όπως προορίζονται: «μιλάει» στο τηλέφωνο, βάζει το παπάκι στο νερό.</p><p class="ideas"><b>Ιδέες:</b> βαρκούλα, παπάκι, τηλέφωνο-παιχνίδι, ζωάκια, ζωολογικός κήπος</p></div></article><article class="stg"><img src="paichnidi-03.jpg" alt="03: Συμβολικό παιχνίδι, 18–24 μηνών" width="720" height="720" loading="lazy"><div><span class="age"><b>03</b> 18–24 μηνών</span><h3>Συμβολικό παιχνίδι</h3><p>Ένα αντικείμενο γίνεται κάτι άλλο: το μπλοκ γίνεται αυτοκίνητο, ο κουβάς γίνεται κατσαρόλα.</p><p class="ideas"><b>Ιδέες:</b> τσουλήθρα, κουβαδάκι και φτυαράκι, μπογιές, παζλ, βιβλία</p></div></article><article class="stg"><img src="paichnidi-04.jpg" alt="04: Παράλληλο, ελεγχόμενο συμβολικό παιχνίδι, 2–3 ετών" width="720" height="720" loading="lazy"><div><span class="age"><b>04</b> 2–3 ετών</span><h3>Παράλληλο, ελεγχόμενο συμβολικό παιχνίδι</h3><p>Τα παιδιά παίζουν το ένα δίπλα στο άλλο και αναπαριστούν σκηνές της καθημερινότητας.</p><p class="ideas"><b>Ιδέες:</b> αεροπλάνο, αυτοκινητάκι, κουζινικά, τουβλάκια κατασκευών</p></div></article><article class="stg"><img src="paichnidi-05.jpg" alt="05: Συντροφικό, κοινωνικό παιχνίδι, 3–4 ετών" width="720" height="720" loading="lazy"><div><span class="age"><b>05</b> 3–4 ετών</span><h3>Συντροφικό, κοινωνικό παιχνίδι</h3><p>Παίζουμε μαζί: μοιραζόμαστε, περιμένουμε τη σειρά μας, ακολουθούμε κανόνες.</p><p class="ideas"><b>Ιδέες:</b> τρίκυκλο, επιτραπέζια, σαπουνόφουσκες, κούνια με φίλους</p></div></article></div>
+<div class="win"><img src="kerdizoume-chanontas.jpg" alt="Κερδίζουμε, χάνοντας; Ο αγώνας ταχύτητας των σαλιγκαριών" width="720" height="720" loading="lazy">
+<div><h3>Κερδίζουμε, χάνοντας;</h3><p>Σε ένα επιτραπέζιο που παίξαμε, τα σαλιγκάρια του λαχανόκηπου έτρεχαν για να φτάσουν… τελευταία! Τα μικρά αστεράκια ξαφνιάστηκαν στην αρχή, μετά έκαναν ό,τι μπορούσαν για να μη φτάσουν πρώτα, και στο τέλος ζητούσαν «Ξανά, ξανά!».</p><p><b>Παίξαμε για να παίξουμε:</b> δεν μας ένοιαζε το αποτέλεσμα, αλλά η χαρά, το γέλιο και η παρέα. Δοκιμάστε το κι εσείς στο σπίτι!</p></div>
+<img src="paixame-gia-na-paixoume.jpg" alt="Παίξαμε για να παίξουμε! Give it a try" width="720" height="720" loading="lazy"></div>
+<div class="win"><img src="dobble.jpg" alt="Dobble: 4 έξυπνες παραλλαγές για γλωσσική ανάπτυξη" width="720" height="720" loading="lazy">
+<div><h3>Dobble: παραλλαγές για γλωσσική ανάπτυξη</h3><p>Ένα γνωστό παιχνίδι με κάρτες, που με μικρές αλλαγές στους κανόνες γίνεται εργαλείο για τη γλώσσα:</p><ol style="padding-left:20px"><li><b>Περιγράψτε τη σχέση ανάμεσα σε δύο εικόνες.</b> Π.χ. «το ιγκλού και ο πάγος είναι και τα δύο κρύα».</li><li><b>Ο ένας περιγράφει, ο άλλος μαντεύει.</b> Π.χ. «Είναι φυτό, το βρίσκεις στην έρημο». «Κάκτος!»</li></ol><p>Αυτές οι παραλλαγές βοηθούν το λεξιλόγιο, τις κατηγορίες λέξεων και την περιγραφή. Ακολουθήστε μας στο <a href="https://www.instagram.com/logohoros.plus/">@logohoros.plus</a> για όλες τις παραλλαγές και για περισσότερες ιδέες.</p></div>
+<img src="dobble-parallages.jpg" alt="Παραλλαγές 1 και 2: σημασιολογικός σύνδεσμος, περιγραφή και μάντεμα" width="720" height="720" loading="lazy"></div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px;counter-reset:s}
+.steps li{counter-increment:s;padding:24px;border-radius:22px;background:var(--soft)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--coral);color:#fff;font-family:Nunito,sans-serif;font-weight:900;font-size:20px;margin-bottom:12px}
+.steps h3{font-size:20px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:16px}
+</style>
+<section class="band" id="pos"><div class="in">
+<div class="sec-h"><h2>Πώς ξεκινάμε</h2><p>Από το πρώτο τηλεφώνημα μέχρι το πρόγραμμα, οι γονείς είναι μέρος της ομάδας.</p></div>
+<ol class="steps">
+<li><h3>Επικοινωνία</h3><p>Μας καλείτε ή μας στέλνετε email και μιλάμε για ό,τι σας απασχολεί.</p></li>
+<li><h3>Αξιολόγηση</h3><p>Γνωρίζουμε το παιδί και αξιολογούμε τις ανάγκες του. Σας ενημερώνουμε για τη διαδικασία με τον ΕΟΠΥΥ.</p></li>
+<li><h3>Εξατομικευμένο πρόγραμμα</h3><p>Ορίζουμε στόχους και συχνότητα συνεδριών μαζί με την οικογένεια.</p></li>
+<li><h3>Συνεργασία με το σπίτι</h3><p>Ασκήσεις για το σπίτι και τακτική ενημέρωση για την πρόοδο.</p></li>
+</ol></div></section>
+
+<style>
+.aic{background:#16224a;color:#fff}
+.aic .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:40px;align-items:center}
+@media(max-width:860px){.aic .in{grid-template-columns:minmax(0,1fr)}}
+.aic h2{font-size:clamp(30px,4vw,44px);font-weight:900}.aic h2 i{font-style:normal;color:#7fb8d9}
+.aic p.l{color:#c8d0ea;margin:14px 0 0}
+.aic img.big{width:min(260px,70%);display:block;margin-bottom:12px}
+.doors{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;max-width:420px}
+.door{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:20px;background:#24316a;color:#fff;text-decoration:none;border:2px solid transparent;min-height:170px}
+.door:hover{border-color:#e8604c}.door b{font-family:Nunito,sans-serif;font-size:21px}.door span{color:#c8d0ea;font-size:15px;flex:1}.door em{font-style:normal;font-weight:700;color:#f5b83d}
+.door.main{background:#e8604c}.door.main span{color:#fff}.door.main em{color:#fff}
+.demo{display:inline-block;background:#e8604c;color:#fff;border-radius:6px;padding:0 8px;font-size:13px;font-weight:700;margin-top:12px}
+</style>
+<section class="band aic" id="aic"><div class="in">
+<div><img class="big" src="aic-logo.svg" alt="Σήμα AIC"><h2>Το σύστημα Agent<i>I</i>Care</h2><p class="l">Ραντεβού, ασκήσεις για το σπίτι, πρόοδος και chat με το κέντρο, σε μία εφαρμογή. Τα AI Agents κάνουν τη ρουτίνα· οι θεραπευτές αποφασίζουν.</p></div>
+<div class="doors">
+<a class="door" href="book.html"><b>Νέοι πελάτες</b><span>Στείλτε αίτημα ραντεβού μέσω AIC και αποκτήστε αμέσως την εφαρμογή σας.</span><em>Αίτημα ραντεβού →</em></a>
+</div></div></section>
+
+<style>
+.contact{background:var(--sun);color:#3f3e47}
+.contact .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:36px;align-items:center}
+@media(max-width:820px){.contact .in{grid-template-columns:minmax(0,1fr)}}
+.contact h2{font-size:clamp(32px,4.4vw,48px);font-weight:900}
+.big{font-family:Nunito,sans-serif;font-weight:900;font-size:clamp(34px,5vw,52px);text-decoration:none;display:inline-block;margin:14px 0 6px;white-space:nowrap}
+.cbox{background:#fff;border-radius:22px;padding:24px;color:#3f3e47}
+.cbox dl{margin:0;display:grid;gap:14px}.cbox dt{font-size:13px;font-weight:600;color:#68656f}.cbox dd{margin:2px 0 0;font-weight:600;overflow-wrap:anywhere}
+.soc{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.soc a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:99px;background:#3f3e47;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+</style>
+<section class="band contact" id="epikoinonia"><div class="in">
+<div><h2>Ας μιλήσουμε για το παιδί σας</h2><p style="margin:12px 0 0;max-width:46ch">Καλέστε μας για ραντεβού ή για οποιαδήποτε ερώτηση.</p>
+<a class="big" href="tel:+302108620234">210 862 0234</a>
+<p style="margin:4px 0 0;font-weight:600">ή κλείστε ραντεβού <a href="book.html" style="font-weight:800">μέσω Τεχνητής Νοημοσύνης</a></p>
+<div class="soc"><a href="https://www.instagram.com/logohoros.plus/">Instagram</a><a href="https://www.facebook.com/logohorosplus/">Facebook</a></div></div>
+<div class="cbox"><dl>
+<div><dt>Διεύθυνση</dt><dd>Ταϋγέτου 8, Κυψέλη 113 64, Αθήνα</dd><dd style="font-weight:400"><a href="https://www.google.com/maps/search/?api=1&amp;query=%CE%A4%CE%B1%CF%8B%CE%B3%CE%AD%CF%84%CE%BF%CF%85%208%20%CE%9A%CF%85%CF%88%CE%AD%CE%BB%CE%B7%20113%2064">Οδηγίες στον χάρτη</a></dd></div>
+<div><dt>Τηλέφωνο</dt><dd>210 862 0234</dd></div>
+<div><dt>ΕΟΠΥΥ</dt><dd>Συνεργαζόμαστε με τον ΕΟΠΥΥ</dd></div>
+<div><dt>Email</dt><dd><a href="mailto:koniari.logo@gmail.com">koniari.logo@gmail.com</a></dd></div>
+</dl></div>
+</div></section>
+
+<style>
+footer{padding:28px max(5vw,16px);font-size:14px;color:var(--mute)}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+</style>
+<footer><div class="in"><span style="display:inline-flex;align-items:center;gap:10px"><img src="logohoros-logo.png" alt="" width="36" height="36" style="border-radius:50%">© Λογοχώρος PLUS · Κόνιαρη Αθηνά - Γλύκα Αγγελική</span><nav aria-label="Είσοδος ομάδας" style="display:flex;gap:16px;flex-wrap:wrap"><a href="office.html">Εφαρμογή γραμματείας</a><a href="therapist.html">Εφαρμογή θεραπευτή</a></nav><span>Προσχέδιο ιστοσελίδας για έγκριση</span></div></footer>
+</body>
+</html>
